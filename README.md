@@ -1,7 +1,5 @@
-<style>
-    ul { list-style-type: square; }
-</style>
 # wieosiy_typis
+
 Dočastná stránka Wieosiy Typiś (Slovní druhy Novorod).
 
 - [Nongeś](nonges.html)
